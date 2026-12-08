@@ -1,0 +1,19 @@
+name = "location-tracker"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "location-tracker-db"
+database_id = "YOUR_D1_DATABASE_ID"
+
+# [[hyperdrive]]
+# binding = "HYPERDRIVE"
+# id = "YOUR_HYPERDRIVE_ID"
+
+# Do NOT put real secrets here.
+# Set these in the Cloudflare Dashboard → Settings → Variables and Secrets.
+# [vars]
+# ADMIN_PASSWORD = "..."
+# SESSION_SECRET = "..."

@@ -1,0 +1,17 @@
+{
+  "name": "location-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Pages location sharing app with live admin dashboard",
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "deploy": "wrangler pages deploy public",
+    "db:init:local": "wrangler d1 execute location-tracker-db --local --file=./schema.sql",
+    "db:init:remote": "wrangler d1 execute location-tracker-db --remote --file=./schema.sql"
+  },
+  "dependencies": {
+    "mysql2": "^3.26.1",
+    "pg": "^8.23.1",
+    "postgres": "^4.2.0"
+  }
+}
